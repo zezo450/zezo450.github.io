@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>برتقالة | توصيات منتجات مختارة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f58220">
+</head>
+<body>
+  <div class="topbar">
+    <div>إفصاح: بنحصل على عمولة من الروابط 💡</div>
+    <div>الأسعار والتوفر بيتحددوا على موقع البائع 🔎</div>
+    <div class="markets"><span>🇪🇬 مصر</span></div>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#"><span class="orange">●</span><div><strong>برتقالة</strong><small>توصيات منتجات مختارة</small></div></a>
+    <div class="search"><span>⌕</span><input id="searchInput" type="search" autocomplete="off" aria-label="البحث عن المنتجات" placeholder="إبحث عن منتج أو قسم..."></div>
+  </header>
+
+  <nav class="nav">
+    <a class="active" href="#">الصفحة الرئيسية</a>
+    <a href="#makeup">المكياج</a>
+    <a href="#skincare">العناية بالبشرة</a>
+    <a href="#accessories">الإكسسوارات</a>
+    <a href="#home">المنزل والمطبخ</a>
+    <a href="#fashion">الأزياء والموضة</a>
+    <a href="#electronics">الإلكترونيات</a>
+    <a href="#disclosure">إفصاح العمولة</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="heroText">
+        <div class="logoText">برتقالة <span>🍊</span></div>
+        <h1>منتجات مختارة من أمازون مصر</h1>
+        <p>بنرشحلك، وإنت بتشتري من موقع البائع مباشرة</p>
+        <a href="#home" class="primary">شوف التوصيات ←</a>
+      </div>
+      <div class="heroArt">
+        <div class="bag">🛍️</div><div class="phone">📱</div><div class="laptop">💻</div>
+        <div class="shoe">👟</div><div class="watch">⌚</div><div class="headphones">🎧</div>
+      </div>
+      <div class="dots">● ● ● ● ●</div>
+    </section>
+
+    <section class="categories">
+      <a href="#makeup">💄<span>المكياج</span></a>
+      <a href="#skincare">🧴<span>العناية بالبشرة</span></a>
+      <a href="#accessories">💍<span>الإكسسوارات</span></a>
+      <a href="#home">🏠<span>المنزل والمطبخ</span></a>
+      <a href="#fashion">👕<span>الأزياء والموضة</span></a>
+      <a href="#electronics">📱<span>الإلكترونيات</span></a>
+    </section>
+
+    <div id="sections"></div>
+
+    <section id="disclosure" class="section disclosure">
+      <h2>إفصاح عن العمولة</h2>
+      <p>برتقالة موقع توصيات وليس متجراً. لا نبيع ولا نشحن ولا نستقبل مدفوعات. بعض الروابط في الموقع روابط عمولة: لو اشتريت من خلالها قد نحصل على نسبة بدون أي تكلفة إضافية عليك. الأسعار وتوفر المنتجات والشحن والإرجاع والضمان كلها بتحددها أمازون مصر، وبرجاء مراجعتها في صفحة المنتج قبل الشراء.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footerBrand"><div class="footerLogo">برتقالة 🍊</div><p>توصيات منتجات مختارة</p></div>
+    <div><h3>الأقسام</h3><p><a href="#makeup">المكياج</a></p><p><a href="#skincare">العناية بالبشرة</a></p><p><a href="#accessories">الإكسسوارات</a></p><p><a href="#home">المنزل والمطبخ</a></p><p><a href="#fashion">الأزياء والموضة</a></p><p><a href="#electronics">الإلكترونيات</a></p></div>
+    <div><h3>معلومات</h3><p><a href="#disclosure">إفصاح العمولة</a></p></div>
+    <div class="copy">© 2026 برتقالة. بنشارك روابط عمولة لأمازون مصر.</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("service-worker.js", { scope: "./" }).catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
